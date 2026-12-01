@@ -18,10 +18,10 @@ TulipaBuilder = {path = ".."}
 [compat]
 CSV = "0.10"
 DataFrames = "1"
-DuckDB = "1"
+DuckDB = "1, 2"
 JuMP = "1"
 TOML = "1"
 TestItemRunner = "1"
-TulipaClustering = "0.5"
+TulipaClustering = "0.5, 0.6"
 TulipaEnergyModel = "0.23"
 XLSX = "0.10, 0.11"
