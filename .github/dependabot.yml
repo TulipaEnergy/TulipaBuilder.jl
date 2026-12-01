@@ -12,5 +12,11 @@ updates:
       - "/test"
     schedule:
       interval: "weekly"
+    groups:
+      # One PR per dependency, covering all directories that use it
+      julia-across-dirs:
+        group-by: dependency-name
+        patterns:
+          - "*"
     ignore:
       - dependency-name: "TulipaBuilder"
