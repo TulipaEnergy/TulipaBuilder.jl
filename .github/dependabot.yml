@@ -6,10 +6,8 @@ updates:
     schedule:
       interval: "weekly"
   - package-ecosystem: "julia"
-    directories:
-      - "/"
-      - "/docs"
-      - "/test"
+    # The root Project.toml is a workspace (test, docs, examples), so "/" covers them all
+    directory: "/"
     schedule:
       interval: "weekly"
     ignore:
