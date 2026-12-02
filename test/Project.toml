@@ -16,7 +16,7 @@ XLSX = "fdbf4ff8-1666-58a4-91e7-1b58723a45e0"
 TulipaBuilder = {path = ".."}
 
 [compat]
-CSV = "0.10"
+CSV = "0.10, 1"
 DataFrames = "1"
 DuckDB = "1, 2"
 JuMP = "1"
